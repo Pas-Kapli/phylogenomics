@@ -26,7 +26,7 @@
       locusrate = 0
       clock = 1 
 
-	 finetune =  1: 0.02 0.02 0.02 0.02 0.02 0.02 0.02 0.02
+	 finetune = 1
          print = 1 0 0 0       # MCMC samples, locusrate, heredityscalars, Genetrees
         burnin = 5000
       sampfreq = 5
