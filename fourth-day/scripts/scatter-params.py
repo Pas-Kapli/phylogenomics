@@ -6,8 +6,8 @@ import matplotlib.pyplot as plt
 import sys
 
 def read_data(filename1, filename2):
-    data1 = pd.read_table(filename1, delim_whitespace=True)
-    data2 = pd.read_table(filename2, delim_whitespace=True)
+    data1 = pd.read_table(filename1, sep=r"\s+")
+    data2 = pd.read_table(filename2, sep=r"\s+")
     return data1, data2
 
 def plot_data(ax, data1, data2, param_prefix, title, label1, label2):
