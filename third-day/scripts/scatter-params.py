@@ -73,7 +73,7 @@ if __name__ == "__main__":
 
     plot_data(axes[0], data1, data2, "tau", r"$\tau$", sys.argv[1], sys.argv[2])
     plot_data(axes[1], data1, data2, "theta", r"$\theta$", sys.argv[1], sys.argv[2])
-    fig.suptitle(r'Posterior means and 95\% CI for parameters $\tau$ and $\theta$')
+    fig.suptitle(r'Posterior means and 95% CI for parameters $\tau$ and $\theta$')
 
     # Hide the unused subplot
     #axes[1, 1].axis('off')
